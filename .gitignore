@@ -1,0 +1,6 @@
+.claude/qa-config.md
+.claude/settings.local.json
+qa-reports/
+__pycache__/
+.DS_Store
+.env

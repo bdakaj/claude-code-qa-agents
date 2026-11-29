@@ -1,4 +1,4 @@
-# Claude QA Agents
+# Claude Code QA Agents
 
 Five [Claude Code](https://docs.claude.com/en/docs/claude-code) commands that do the heavy lifting of a QA engineer's day: analyze a ticket against the real code, inspect what was merged, compare two releases before go/no-go, turn the test scenario into a Zephyr test case, and turn it into a passing Playwright test.
 
@@ -53,7 +53,7 @@ QA_REPORTS_DIR=examples/qa-reports python3 .claude/scripts/qa_testcase.py parse 
 
 ## Related
 
-- [qa-agent-dashboard](https://github.com/bdakaj/qa-agent-dashboard): a local web UI that runs these commands, shows the Jira queue and keeps every report searchable.
+- [QA AI-assisted Dashboard](https://github.com/bdakaj/qa-ai-assisted-dashboard): a local web UI that runs these commands, shows the Jira queue and keeps every report searchable.
 
 ## License
 
